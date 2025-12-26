@@ -1,0 +1,55 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #fff;
+  overflow-y: scroll;
+  scrollbar-width: none;
+}
+
+body::-webkit-scrollbar {
+  display: none;
+}
+
+header {
+  background: #0a58ca;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.tela {
+  display: none;
+  padding: 20px;
+}
+
+.tela.ativa {
+  display: block;
+}
+
+button {
+  width: 100%;
+  padding: 18px;
+  margin: 0;
+  background: #000;
+  color: #fff;
+  border: none;
+  font-size: 18px;
+}
+
+button + button {
+  border-top: 1px solid #333;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 6px 0;
+}
+
+h2 {
+  text-align: center;
+}

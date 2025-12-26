@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>LZ Marido de Aluguel</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>LZ Marido de Aluguel</h1>
+</header>
+
+<div id="app">
+
+  <!-- DASHBOARD -->
+  <section id="dashboard" class="tela ativa">
+    <button onclick="abrirTela('ordens')">Ordens de Serviço</button>
+    <button onclick="abrirTela('clientes')">Clientes</button>
+    <button onclick="abrirTela('estoque')">Estoque</button>
+    <button onclick="abrirTela('servicos')">Preço dos Serviços</button>
+    <button onclick="abrirTela('orcamentos')">Orçamentos</button>
+    <button onclick="abrirTela('financeiro')">Financeiro</button>
+  </section>
+
+  <!-- ORDENS -->
+  <section id="ordens" class="tela">
+    <h2>Ordens de Serviço</h2>
+    <button onclick="novaOrdem()">+ Nova Ordem</button>
+    <div id="listaOrdens"></div>
+    <button onclick="voltar()">Voltar</button>
+  </section>
+
+  <!-- NOVA ORDEM -->
+  <section id="novaOrdem" class="tela">
+    <h2>Nova Ordem</h2>
+
+    <input placeholder="Cliente" id="ordCliente">
+    <input placeholder="Serviço" id="ordServico">
+
+    <label>Início</label>
+    <input type="time" id="ordInicio">
+
+    <label>Fim</label>
+    <input type="time" id="ordFim">
+
+    <textarea placeholder="Observações" id="ordObs"></textarea>
+
+    <button onclick="salvarOrdem()">Salvar Ordem</button>
+    <button onclick="voltar()">Cancelar</button>
+  </section>
+
+  <!-- CLIENTES -->
+  <section id="clientes" class="tela">
+    <h2>Clientes</h2>
+    <input placeholder="Nome do cliente" id="clienteNome">
+    <button onclick="addCliente()">Adicionar</button>
+    <div id="listaClientes"></div>
+    <button onclick="voltar()">Voltar</button>
+  </section>
+
+  <!-- ESTOQUE -->
+  <section id="estoque" class="tela">
+    <h2>Estoque</h2>
+    <input placeholder="Material" id="matNome">
+    <input type="number" placeholder="Qtd" id="matQtd">
+    <input type="number" placeholder="Preço" id="matPreco">
+    <button onclick="addMaterial()">Salvar</button>
+    <div id="listaEstoque"></div>
+    <button onclick="voltar()">Voltar</button>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section id="servicos" class="tela">
+    <h2>Preço dos Serviços</h2>
+    <input placeholder="Serviço" id="servNome">
+    <input type="number" placeholder="Preço" id="servPreco">
+    <button onclick="addServico()">Adicionar</button>
+    <div id="listaServicos"></div>
+    <button onclick="voltar()">Voltar</button>
+  </section>
+
+  <!-- ORÇAMENTOS -->
+  <section id="orcamentos" class="tela">
+    <h2>Orçamentos</h2>
+    <input placeholder="Cliente" id="orcCliente">
+    <input placeholder="Serviço" id="orcServico">
+    <input type="number" placeholder="Valor" id="orcValor">
+    <button onclick="salvarOrcamento()">Salvar Orçamento</button>
+    <div id="listaOrcamentos"></div>
+    <button onclick="voltar()">Voltar</button>
+  </section>
+
+  <!-- FINANCEIRO -->
+  <section id="financeiro" class="tela">
+    <h2>Financeiro</h2>
+    <div id="financeiroDados"></div>
+    <button onclick="voltar()">Voltar</button>
+  </section>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
